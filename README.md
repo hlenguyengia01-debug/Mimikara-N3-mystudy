@@ -1,0 +1,1 @@
+# Mimikara-N3-mystudy
